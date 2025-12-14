@@ -1,0 +1,183 @@
+2025-12-13 13:44:59 +0000 [MT] Initial pipeline context: <IDEDistributionProcessingPipelineContext: 0x11cdfd9e0; archive(resolved)="<IDEArchive: 0x11c2408e0>", distributionTask(resolved)="2", distributionDestination(resolved)="1", distributionMethod(resolved)="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team(resolved)="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	Chain (14, self inclusive):
+	<IDEDistributionProcessingPipelineContext: 0x11cdfd9e0; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionProcessingPipelineContext: 0x11dd25f20; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x11dd26210; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x11c1f75b0; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x11c1f7220; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x11c1f6f90; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x158ee1c60; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x158eddf10; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x11cd608d0; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="<IDEProvisioningBasicTeam: 0x11c1deb50; teamID='2JRKPPK34A', teamName='(null)'>">
+	<IDEDistributionContext: 0x11c1dc640; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="(null)">
+	<IDEDistributionContext: 0x158eb0fc0; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="(null)">
+	<IDEDistributionContext: 0x11c1db5c0; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="(null)">
+	<IDEDistributionContext: 0x158e74dd0; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="<IDEDistributionMethodDevelopmentSigned: 0x158e9a850>", team="(null)">
+	<IDEDistributionContext: 0x11c241020; archive = "<IDEArchive: 0x11c2408e0>", distributionMethod="(null)", team="(null)">
+</IDEDistributionProcessingPipelineContext: 0x11cdfd9e0>
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionCreateDestRootStep
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionCopyItemStep
+2025-12-13 13:44:59 +0000 [MT] Running /usr/bin/ditto '-V' '/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app' '/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root/Payload/GuidedCaptureSample.app'
+2025-12-13 13:44:59 +0000  >>> Copying /Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app 
+2025-12-13 13:44:59 +0000  copying file ./_CodeSignature/CodeResources ... 
+2025-12-13 13:44:59 +0000  6492 bytes for ./_CodeSignature/CodeResources
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPhone-FixedHeight-unflippable-low.mp4 ... 
+2025-12-13 13:44:59 +0000  530880 bytes for ./ScanPasses-iPhone-FixedHeight-unflippable-low.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPhone-FixedHeight-1.mp4 ... 
+2025-12-13 13:44:59 +0000  774372 bytes for ./ScanPasses-iPhone-FixedHeight-1.mp4
+2025-12-13 13:44:59 +0000  copying file ./Settings.bundle/en.lproj/Root.strings ... 
+2025-12-13 13:44:59 +0000  353 bytes for ./Settings.bundle/en.lproj/Root.strings
+2025-12-13 13:44:59 +0000  copying file ./Settings.bundle/Root.plist ... 
+2025-12-13 13:44:59 +0000  639 bytes for ./Settings.bundle/Root.plist
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPad-FixedHeight-unflippable-high.mp4 ... 
+2025-12-13 13:44:59 +0000  794098 bytes for ./ScanPasses-iPad-FixedHeight-unflippable-high.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPhone-FixedHeight-2.mp4 ... 
+2025-12-13 13:44:59 +0000  1016388 bytes for ./ScanPasses-iPhone-FixedHeight-2.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPhone-FixedHeight-3.mp4 ... 
+2025-12-13 13:44:59 +0000  1223862 bytes for ./ScanPasses-iPhone-FixedHeight-3.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPhone-FixedHeight-unflippable-high.mp4 ... 
+2025-12-13 13:44:59 +0000  767782 bytes for ./ScanPasses-iPhone-FixedHeight-unflippable-high.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanTutorial-iPad-Area.mp4 ... 
+2025-12-13 13:44:59 +0000  2223994 bytes for ./ScanTutorial-iPad-Area.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPad-FixedHeight-2.mp4 ... 
+2025-12-13 13:44:59 +0000  1041130 bytes for ./ScanPasses-iPad-FixedHeight-2.mp4
+2025-12-13 13:44:59 +0000  copying file ./README.md ... 
+2025-12-13 13:44:59 +0000  570 bytes for ./README.md
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPad-FixedHeight-3.mp4 ... 
+2025-12-13 13:44:59 +0000  1248260 bytes for ./ScanPasses-iPad-FixedHeight-3.mp4
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPad-FixedHeight-1.mp4 ... 
+2025-12-13 13:44:59 +0000  800745 bytes for ./ScanPasses-iPad-FixedHeight-1.mp4
+2025-12-13 13:44:59 +0000  copying file ./GuidedCaptureSample ... 
+2025-12-13 13:44:59 +0000  699840 bytes for ./GuidedCaptureSample
+2025-12-13 13:44:59 +0000  copying file ./Assets.car ... 
+2025-12-13 13:44:59 +0000  499864 bytes for ./Assets.car
+2025-12-13 13:44:59 +0000  copying file ./PrivacyInfo.xcprivacy ... 
+2025-12-13 13:44:59 +0000  461 bytes for ./PrivacyInfo.xcprivacy
+2025-12-13 13:44:59 +0000  copying file ./embedded.mobileprovision ... 
+2025-12-13 13:44:59 +0000  12572 bytes for ./embedded.mobileprovision
+2025-12-13 13:44:59 +0000  copying file ./Info.plist ... 
+2025-12-13 13:44:59 +0000  1303 bytes for ./Info.plist
+2025-12-13 13:44:59 +0000  copying file ./ScanTutorial-iPhone-Area.mp4 ... 
+2025-12-13 13:44:59 +0000  2203419 bytes for ./ScanTutorial-iPhone-Area.mp4
+2025-12-13 13:44:59 +0000  copying file ./PkgInfo ... 
+2025-12-13 13:44:59 +0000  8 bytes for ./PkgInfo
+2025-12-13 13:44:59 +0000  copying file ./ScanPasses-iPad-FixedHeight-unflippable-low.mp4 ... 
+2025-12-13 13:44:59 +0000  567595 bytes for ./ScanPasses-iPad-FixedHeight-unflippable-low.mp4
+2025-12-13 13:44:59 +0000 [MT] /usr/bin/ditto exited with 0
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionEmbedProfileStep
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionInfoPlistStep
+2025-12-13 13:44:59 +0000 [MT] Skipping step: IDEDistributionInfoPlistStep because it said so
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionAppThinningPlistStep
+2025-12-13 13:44:59 +0000 [MT] Skipping step: IDEDistributionAppThinningPlistStep because it said so
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionSymbolsStep
+2025-12-13 13:44:59 +0000 [MT] Skipping step: IDEDistributionSymbolsStep because it said so
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionAppThinningStep
+2025-12-13 13:44:59 +0000 [MT] Skipping step: IDEDistributionAppThinningStep because it said so
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionArchThinningStep
+2025-12-13 13:44:59 +0000 [MT] Archs to thin for item /Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app are []
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionODRStep
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionStripXattrsStep
+2025-12-13 13:44:59 +0000 [MT] Skipping stripping extended attributes because the codesign step will strip them.
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionCodesignStep
+2025-12-13 13:44:59 +0000 [MT] Entitlements for <IDEDistributionItem: 0x11cd779f0; bundleID='com.example.apple-samplecode.guided-capture-sample2JRKPPK34A', path='<DVTFilePath:0x11c240cb0:'/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11c1dccd0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd41630; name='Apple Development: cyubahirorichard250@icloud.com (KNU7UAC8AB)', hash='86F67ACD30536B0E9CA53CF0750638D70BB9EA1B', serialNumber='21B248C8E383BED103B0A27DA52DAA89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-12-07 08:06:57 +0000''>', entitlements='{
+    "application-identifier" = "2JRKPPK34A.com.example.apple-samplecode.guided-capture-sample2JRKPPK34A";
+    "com.apple.developer.team-identifier" = 2JRKPPK34A;
+    "get-task-allow" = 1;
+}', teamID='2JRKPPK34A', identifier='com.example.apple-samplecode.guided-capture-sample2JRKPPK34A', executablePath='<DVTFilePath:0x11c1ad8b0:'/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app/GuidedCaptureSample'>', hardenedRuntime='0'>'>: {
+    "application-identifier" = "2JRKPPK34A.com.example.apple-samplecode.guided-capture-sample2JRKPPK34A";
+    "com.apple.developer.team-identifier" = 2JRKPPK34A;
+    "get-task-allow" = 1;
+}
+2025-12-13 13:44:59 +0000 [MT] Associated App Clip Identifiers Filter: Skipping because "com.apple.developer.associated-appclip-app-identifiers" is not present
+2025-12-13 13:44:59 +0000 [MT] Entitlements for <IDEDistributionItem: 0x11cd779f0; bundleID='com.example.apple-samplecode.guided-capture-sample2JRKPPK34A', path='<DVTFilePath:0x11c240cb0:'/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11c1dccd0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x158e6db10; name='Apple Development: cyubahirorichard250@icloud.com (KNU7UAC8AB)', hash='86F67ACD30536B0E9CA53CF0750638D70BB9EA1B', serialNumber='21B248C8E383BED103B0A27DA52DAA89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-12-07 08:06:57 +0000''>', entitlements='{
+    "application-identifier" = "2JRKPPK34A.com.example.apple-samplecode.guided-capture-sample2JRKPPK34A";
+    "com.apple.developer.team-identifier" = 2JRKPPK34A;
+    "get-task-allow" = 1;
+}', teamID='2JRKPPK34A', identifier='com.example.apple-samplecode.guided-capture-sample2JRKPPK34A', executablePath='<DVTFilePath:0x11c1ad8b0:'/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app/GuidedCaptureSample'>', hardenedRuntime='0'>'> are: {
+    "application-identifier" = "2JRKPPK34A.com.example.apple-samplecode.guided-capture-sample2JRKPPK34A";
+    "com.apple.developer.team-identifier" = 2JRKPPK34A;
+    "get-task-allow" = 1;
+}
+2025-12-13 13:44:59 +0000 [MT] Writing entitlements for <IDEDistributionItem: 0x11cd779f0; bundleID='com.example.apple-samplecode.guided-capture-sample2JRKPPK34A', path='<DVTFilePath:0x11c240cb0:'/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0x11c1dccd0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0x11cd41630; name='Apple Development: cyubahirorichard250@icloud.com (KNU7UAC8AB)', hash='86F67ACD30536B0E9CA53CF0750638D70BB9EA1B', serialNumber='21B248C8E383BED103B0A27DA52DAA89', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-12-07 08:06:57 +0000''>', entitlements='{
+    "application-identifier" = "2JRKPPK34A.com.example.apple-samplecode.guided-capture-sample2JRKPPK34A";
+    "com.apple.developer.team-identifier" = 2JRKPPK34A;
+    "get-task-allow" = 1;
+}', teamID='2JRKPPK34A', identifier='com.example.apple-samplecode.guided-capture-sample2JRKPPK34A', executablePath='<DVTFilePath:0x11c1ad8b0:'/Users/macbookair/Downloads/ScanningObjectsUsingObjectCapture/build/GuidedCaptureSample.xcarchive/Products/Applications/GuidedCaptureSample.app/GuidedCaptureSample'>', hardenedRuntime='0'>'> to: /var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/entitlements~~~u3IZ2O
+2025-12-13 13:44:59 +0000 [MT] invoking codesign: <NSConcreteTask: 0x11c2b85f0; launchPath='/usr/bin/codesign', arguments='(
+    "-f",
+    "-s",
+    86F67ACD30536B0E9CA53CF0750638D70BB9EA1B,
+    "--entitlements",
+    "/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/entitlements~~~u3IZ2O",
+    "--preserve-metadata=identifier,flags,runtime,launch-constraints,library-constraints",
+    "--generate-entitlement-der",
+    "--strip-disallowed-xattrs",
+    "-vvv",
+    "/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root/Payload/GuidedCaptureSample.app"
+)'>
+2025-12-13 13:44:59 +0000 [MT] codesign output: /var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root/Payload/GuidedCaptureSample.app: replacing existing signature
+/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root/Payload/GuidedCaptureSample.app: signed app bundle with Mach-O thin (arm64) [com.example.apple-samplecode.guided-capture-sample2JRKPPK34A]
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionZipODRItemStep
+2025-12-13 13:44:59 +0000 [MT] Skipping step: IDEDistributionZipODRItemStep because it said so
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionCreateIPAStep
+2025-12-13 13:44:59 +0000 [MT] Running /usr/bin/ditto '-V' '-c' '-k' '--norsrc' '/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root' '/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Packages/GuidedCaptureSample.ipa'
+2025-12-13 13:44:59 +0000  >>> Copying /var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root 
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/_CodeSignature/CodeResources ... 
+2025-12-13 13:44:59 +0000  6492 bytes for ./Payload/GuidedCaptureSample.app/_CodeSignature/CodeResources
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-unflippable-low.mp4 ... 
+2025-12-13 13:44:59 +0000  530880 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-unflippable-low.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-1.mp4 ... 
+2025-12-13 13:44:59 +0000  774372 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-1.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/Settings.bundle/en.lproj/Root.strings ... 
+2025-12-13 13:44:59 +0000  353 bytes for ./Payload/GuidedCaptureSample.app/Settings.bundle/en.lproj/Root.strings
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/Settings.bundle/Root.plist ... 
+639 bytes for ./Payload/GuidedCaptureSample.app/Settings.bundle/Root.plist
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-unflippable-high.mp4 ... 
+2025-12-13 13:44:59 +0000  794098 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-unflippable-high.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-2.mp4 ... 
+2025-12-13 13:44:59 +0000  1016388 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-2.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-3.mp4 ... 
+2025-12-13 13:44:59 +0000  1223862 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-3.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-unflippable-high.mp4 ... 
+2025-12-13 13:44:59 +0000  767782 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPhone-FixedHeight-unflippable-high.mp4
+copying file ./Payload/GuidedCaptureSample.app/ScanTutorial-iPad-Area.mp4 ... 
+2025-12-13 13:44:59 +0000  2223994 bytes for ./Payload/GuidedCaptureSample.app/ScanTutorial-iPad-Area.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-2.mp4 ... 
+2025-12-13 13:44:59 +0000  1041130 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-2.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/README.md ... 
+570 bytes for ./Payload/GuidedCaptureSample.app/README.md
+copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-3.mp4 ... 
+2025-12-13 13:44:59 +0000  1248260 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-3.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-1.mp4 ... 
+2025-12-13 13:44:59 +0000  800745 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-1.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/GuidedCaptureSample ... 
+2025-12-13 13:44:59 +0000  699840 bytes for ./Payload/GuidedCaptureSample.app/GuidedCaptureSample
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/Assets.car ... 
+2025-12-13 13:44:59 +0000  499864 bytes for ./Payload/GuidedCaptureSample.app/Assets.car
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/PrivacyInfo.xcprivacy ... 
+461 bytes for ./Payload/GuidedCaptureSample.app/PrivacyInfo.xcprivacy
+copying file ./Payload/GuidedCaptureSample.app/embedded.mobileprovision ... 
+2025-12-13 13:44:59 +0000  12572 bytes for ./Payload/GuidedCaptureSample.app/embedded.mobileprovision
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/Info.plist ... 
+2025-12-13 13:44:59 +0000  1303 bytes for ./Payload/GuidedCaptureSample.app/Info.plist
+copying file ./Payload/GuidedCaptureSample.app/ScanTutorial-iPhone-Area.mp4 ... 
+2025-12-13 13:44:59 +0000  2203419 bytes for ./Payload/GuidedCaptureSample.app/ScanTutorial-iPhone-Area.mp4
+2025-12-13 13:44:59 +0000  copying file ./Payload/GuidedCaptureSample.app/PkgInfo ... 
+8 bytes for ./Payload/GuidedCaptureSample.app/PkgInfo
+copying file ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-unflippable-low.mp4 ... 
+2025-12-13 13:44:59 +0000  567595 bytes for ./Payload/GuidedCaptureSample.app/ScanPasses-iPad-FixedHeight-unflippable-low.mp4
+2025-12-13 13:44:59 +0000 [MT] /usr/bin/ditto exited with 0
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionAppStoreInformationStep
+2025-12-13 13:44:59 +0000 [MT] Skipping step: IDEDistributionAppStoreInformationStep because it said so
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionGenerateProcessedDistributionItems
+2025-12-13 13:44:59 +0000 [MT] IDEDistributionItem init <DVTFilePath:0x11c2a7370:'/var/folders/pr/8577tr3j3_1cvrdwr1211zxr0000gn/T/XcodeDistPipeline.~~~yYZyl9/Root/Payload/GuidedCaptureSample.app'>
+2025-12-13 13:44:59 +0000 [MT] Processing step: IDEDistributionCreateManifestStep

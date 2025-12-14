@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>GuidedCaptureSample.ipa</key>
+	<array>
+		<dict>
+			<key>architectures</key>
+			<array>
+				<string>arm64</string>
+			</array>
+			<key>buildNumber</key>
+			<string>1</string>
+			<key>certificate</key>
+			<dict>
+				<key>SHA1</key>
+				<string>86F67ACD30536B0E9CA53CF0750638D70BB9EA1B</string>
+				<key>dateExpires</key>
+				<string>07/12/2026</string>
+				<key>type</key>
+				<string>Apple Development</string>
+			</dict>
+			<key>entitlements</key>
+			<dict>
+				<key>application-identifier</key>
+				<string>2JRKPPK34A.com.example.apple-samplecode.guided-capture-sample2JRKPPK34A</string>
+				<key>com.apple.developer.team-identifier</key>
+				<string>2JRKPPK34A</string>
+				<key>get-task-allow</key>
+				<true/>
+			</dict>
+			<key>name</key>
+			<string>GuidedCaptureSample.app</string>
+			<key>profile</key>
+			<dict>
+				<key>UUID</key>
+				<string>f6c4303f-ae3b-4840-bec4-601d117359c6</string>
+				<key>dateExpires</key>
+				<string>20/12/2025</string>
+				<key>name</key>
+				<string>iOS Team Provisioning Profile: com.example.apple-samplecode.guided-capture-sample2JRKPPK34A</string>
+			</dict>
+			<key>team</key>
+			<dict>
+				<key>id</key>
+				<string>2JRKPPK34A</string>
+				<key>name</key>
+				<string></string>
+			</dict>
+			<key>versionNumber</key>
+			<string>1.0</string>
+		</dict>
+	</array>
+</dict>
+</plist>
